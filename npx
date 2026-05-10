@@ -9,5 +9,5 @@ docker run \
   --workdir /workspace \
   --env NODE_OPTIONS="--experimental-vm-modules --no-warnings" \
   --entrypoint npx \
-  node:16.13.1-alpine3.14 \
+  node:22-alpine \
   "$@"
